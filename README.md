@@ -11,10 +11,14 @@ Anything text-related I mostly do it in Neovim
 
 ## Home Manager
 
-This repository exposes a Home Manager module that syncs the configuration to a
-writable `~/.config/nvim` directory, preserving `lazy-lock.json` across
-activations. It also installs Neovim and the basic command-line tools used by
-the config and its plugin installers.
+This repository exposes a Home Manager module that installs Neovim and its
+external command-line dependencies. It does not manage the configuration
+directory; keep a writable checkout at `~/.config/nvim` so Lazy can update
+`lazy-lock.json` in place. For example:
+
+```sh
+ln -s /path/to/nvim-conf ~/.config/nvim
+```
 
 Add it as a flake input:
 
