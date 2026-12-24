@@ -7,8 +7,6 @@
         mutableConfig = "${config.xdg.configHome}/nvim";
       in
       {
-        programs.neovim.enable = true;
-
         home.activation.syncNvimConfig = lib.hm.dag.entryAfter [ "writeBoundary" ] ''
           if [ -L ${lib.escapeShellArg mutableConfig} ]; then
             ${pkgs.coreutils}/bin/rm -- ${lib.escapeShellArg mutableConfig}
@@ -35,6 +33,7 @@
           git
           gnumake
           gnutar
+          neovim
           nodejs
           ripgrep
           tree-sitter

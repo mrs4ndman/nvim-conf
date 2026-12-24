@@ -11,8 +11,9 @@ Anything text-related I mostly do it in Neovim
 
 ## Home Manager
 
-This repository exposes a Home Manager module that links the configuration to
-`~/.config/nvim`, enables Neovim, and adds the basic command-line tools used by
+This repository exposes a Home Manager module that syncs the configuration to a
+writable `~/.config/nvim` directory, preserving `lazy-lock.json` across
+activations. It also installs Neovim and the basic command-line tools used by
 the config and its plugin installers.
 
 Add it as a flake input:
