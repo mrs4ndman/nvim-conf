@@ -12,6 +12,7 @@
         gnutar
         neovim
         nodejs
+        python3
         ripgrep
         tree-sitter
         unzip
