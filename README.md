@@ -9,6 +9,27 @@ It's a setup I use for many things, a few to note:
 
 Anything text-related I mostly do it in Neovim
 
+## Home Manager
+
+This repository exposes a Home Manager module that links the configuration to
+`~/.config/nvim`, enables Neovim, and adds the basic command-line tools used by
+the config and its plugin installers.
+
+Add it as a flake input:
+
+```nix
+inputs.nvim-conf.url = "github:mrs4ndman/nvim-conf";
+```
+
+Then import the module in the Home Manager user configuration (replace
+`myuser` with the actual username):
+
+```nix
+home-manager.users.myuser = {
+  imports = [ inputs.nvim-conf.homeManagerModules.default ];
+};
+```
+
 I sincerely do not recommend using it. "*Why?*" ↓
 1. I do not plan on using it on Windows / macOS.
 2. It has over 100 plugins by now and some weird binds that only work for me.
