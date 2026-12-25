@@ -86,8 +86,9 @@ return {
   },
   {
     "nyoom-engineering/oxocarbon.nvim",
-    -- lazy = false,
-    -- priority = 1000,
+    lazy = false,
+    build = false,
+    priority = 1000,
     config = function()
       vim.cmd("colorscheme oxocarbon")
       vim.opt.guicursor = ""

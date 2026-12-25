@@ -8,6 +8,7 @@ return {
       event = { "BufReadPost" },
       cmd = "Mason",
       opts = {
+        PATH = "append",
         ui = {
           icons = {
             package_installed = "✓",
@@ -25,7 +26,6 @@ return {
         -- Formatters
         "cbfmt",
         "shfmt",
-        "stylua",
         "prettierd",
         "commitlint",
         "clang-format",
@@ -40,7 +40,6 @@ return {
         "php-debug-adapter",
         "debugpy",
         -- LSPs
-        "lua-language-server",
         "vim-language-server",
         "html-lsp",
         "astro-language-server",
@@ -62,6 +61,8 @@ return {
         "yaml-language-server",
         "ruff",
         "sql-formatter",
+        "nixfmt",
+        "nil",
         -- "rust-analyzer",
         "gopls",
         "jdtls",

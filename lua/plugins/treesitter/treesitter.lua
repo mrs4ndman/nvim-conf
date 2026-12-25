@@ -29,6 +29,7 @@ return {
         "luadoc",
         "markdown",
         "markdown_inline",
+        "nix",
         "php",
         "python",
         "query",

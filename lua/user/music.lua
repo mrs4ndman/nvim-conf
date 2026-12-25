@@ -1,6 +1,7 @@
 local M = {}
 -- Execute the playerctl command and capture its output
-local playerctl_command = "playerctl -p presto metadata"
+-- local playerctl_command = "playerctl -p presto metadata"
+local playerctl_command = "playerctl metadata"
 
 -- Initialize variables to store extracted information
 local title, artist, album

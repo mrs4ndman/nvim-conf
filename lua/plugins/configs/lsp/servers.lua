@@ -160,6 +160,10 @@ local servers = {
     on_attach = on_attach,
     capabilities = capabilities,
   },
+  ["nil_ls"] = {
+    on_attach = on_attach,
+    capabilities = capabilities,
+  },
 
   -- Not in use
 
